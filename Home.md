@@ -30,3 +30,13 @@ cd buildroot
 make pinephone_defconfig
 make
 ```
+
+# Key generation
+
+I've also implemented proof of concept on key creation and configuration management system.
+
+![build_constellation](https://user-images.githubusercontent.com/125125677/226091553-b813d3d7-9042-4d17-a9c3-21536b7dd93b.png)
+
+With this you can create required vault files and deploy them to MicroSD card with bootable OS image produced by buildroot. 
+
+Please note that this implementation is work in progress state and not yet available here.
