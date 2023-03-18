@@ -2,7 +2,7 @@
 
 This is small and experimental buildroot external tree to build simple firmware for Pinephone. This firmware is highly experimental and requires manual partitioning of MicroSD card and supporting _vault file_ to be fully functional. Buildroot with pineext builds OOB-Comm - Out-Of-Band communication firmware with QT/QML based user interface. It utilizes One-Time-Pad for security and serves ten peer capability to communicate with speech and messaging. 
 
-With this example you are able to experiment with small Linux firmware image instead of bloated distros and hopefully you could complement my poor QT/QML coding skills. 
+With this example you are able to experiment with small Linux firmware image instead of bloated distros and hopefully you could complement my poor QT/QML coding skills for this project.
 
 If any questions, you can contact me with XMPP: re_theatre@5222.de or via my [web page](https://resilience-theatre.com/).
 
