@@ -6,7 +6,7 @@ With this example you are able to experiment with small Linux firmware image ins
 
 If any questions, you can contact me with XMPP: re_theatre@5222.de or via my [web page](https://resilience-theatre.com/).
 
-Please note that XMPP address above is NOT email address!
+Please note that XMPP address above is NOT an email address!
 
 ## Building
 
