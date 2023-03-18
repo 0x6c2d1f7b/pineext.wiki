@@ -1,6 +1,10 @@
 # Welcome to the pineext wiki!
 
-This is small and experimental buildroot external tree to build simple firmware for Pinephone. 
+This is small and experimental buildroot external tree to build simple firmware for Pinephone. This firmware is highly experimental and requires manual partitioning of MicroSD card and support _vault file_ to be fully functional.
+
+Buildroot with pineext builds OOB-Comm - Out-Of-Band communication firmware with QT/QML based user interface. It utilizes One-Time-Pad for security and serves ten peer capability to communicate with speech and messaging. 
+
+If any questions, you can contact me with XMPP: re_theatre@5222.de or via my [web page.](https://resilience-theatre.com/).
 
 ## Building
 
